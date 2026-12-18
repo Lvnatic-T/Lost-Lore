@@ -14,10 +14,10 @@
       "spawnablePositionType": "grounded",
       "bucket": "ultra-rare",
       "level": "73",
-      "weight": 5.25,
+      "weight": 2.125,
       "weightMultipliers": [
         {
-          "multiplier": 2.5,
+          "multiplier": 1.5,
           "condition": {
             "timeRange": "night"
           }
@@ -52,10 +52,10 @@
       "spawnablePositionType": "grounded",
       "bucket": "boss",
       "level": "73",
-      "weight": 55.0,
+      "weight": 12.5,
       "weightMultipliers": [
         {
-          "multiplier": 2.5,
+          "multiplier": 1.5,
           "condition": {
             "timeRange": "night"
           }

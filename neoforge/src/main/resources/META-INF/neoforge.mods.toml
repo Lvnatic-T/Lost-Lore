@@ -7,7 +7,7 @@ license = "Lvnatic's General license"
 modId = "lost_lore"
 version = "${version}"
 displayName = "Cobblemon: Lost Lore"
-authors = "Lvnatic, YajatKaul"
+authors = "Lvnatic"
 description = '''
 This addon aims to add the extended canon that is the anime/movies, side games & manga to Cobblemon!
 '''

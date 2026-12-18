@@ -6,4 +6,5 @@
 - Boosts catch rate by 3× with Terapagos in your party, 3× on Terastallized Pokémon & 5× if both apply
 
 ## Smaller Additions, updates & fixes:
+- Massively reduced the spawn rates of MT & MT2
 - Fixed Charizard Mega X & Y Clones not having red eyes

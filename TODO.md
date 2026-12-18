@@ -1,14 +1,12 @@
 # To-do List:
 ## For next update:
-- recolor shadow gem
-- Add picture of Ange
-- add missing recipes
+- recolor Shadow Gem assets
+- Add picture of Ange (mod page)
+- add missing recipes (mod page)
 - Fix Poser for Ange (Portrait & Profile)
-- [Ancient Poké Ball](https://bulbapedia.bulbagarden.net/wiki/Ancient_Poké_Ball)
-- Typing minigame for typing ball (?)
+- [Ancient Poké Ball](https://bulbapedia.bulbagarden.net/wiki/Ancient_Poké_Ball) assets
 - Radiating Zygarde Core
-- Reduce MT & MT2 spawn rates A LOT
-- Add seat locators too eevees for COBBLEVERSE
+- Add seat locators too Eevees for COBBLEVERSE
 
 ## Pokémon additions:
 - ??? & Shadow Arceus from Sanji
@@ -22,3 +20,4 @@
 
 ## Low Prio or unfixable:
 - ~~Ask Beezy for permission to use the Pokopia models~~ wait for an answer or makes ones myself idk
+- Typing minigame for typing ball (?)
