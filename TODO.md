@@ -7,7 +7,6 @@
 - [Ancient Poké Ball](https://bulbapedia.bulbagarden.net/wiki/Ancient_Poké_Ball)
 - Typing minigame for typing ball (?)
 - Radiating Zygarde Core
-- Charizard Y doesn't have red eyes
 - Reduce MT & MT2 spawn rates A LOT
 - Add seat locators too eevees for COBBLEVERSE
 
