@@ -7,4 +7,6 @@
 
 ## Smaller Additions, updates & fixes:
 - Massively reduced the spawn rates of MT & MT2
+- Fixed Armored Mewtwo not being able to Mega Evolve
 - Fixed Charizard Mega X & Y Clones not having red eyes
+- Fixed Armored Mewtwo being able to use the regular X/Y Mega Stones

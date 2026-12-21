@@ -1,9 +1,9 @@
 # To-do List:
 ## For next update:
-- recolor Shadow Gem assets
+- Recolor Shadow Gem assets
 - Add picture of Ange (mod page)
-- add missing recipes (mod page)
-- Fix Poser for Ange (Portrait & Profile)
+- Add missing recipes (mod page)
+- Add Pokéballs section (mod page)
 - [Ancient Poké Ball](https://bulbapedia.bulbagarden.net/wiki/Ancient_Poké_Ball) assets
 - Radiating Zygarde Core
 - Add seat locators too Eevees for COBBLEVERSE
